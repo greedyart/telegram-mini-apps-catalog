@@ -266,6 +266,15 @@
       "status": "ok"
     },
     {
+      "name": "isLiberty",
+      "url": "https://t.me/islibertyBot",
+      "description": "Watch YouTube, VK Video, Rutube or live TV channels together with friends in sync: create a room, share the link, chat while watching. Free, no sign-up.",
+      "category": "Products",
+      "contributedBy": "aaapi-net",
+      "lastChecked": "2026-12-12",
+      "status": "ok"
+    },
+    {
       "name": "Lexicon",
       "url": "https://t.me/lexicon_snap_bot?startapp=cat_awesome",
       "description": "Flashcards for memorizing foreign words: own decks by language pair, auto-translate suggestions, streaks and reminders. Pixel-art UI, EN/RU/PT/ES/FR.",
